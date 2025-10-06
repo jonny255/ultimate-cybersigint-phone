@@ -4,7 +4,7 @@ A toolkit using cuttlefish for android phones, that would have all of the cyber 
 
 ## Various Enclaves/applications for project':'
 
-- Driver Gigs
+- Driver Gigs - Since apps will be in the cloud, AI could be run to manage gigs and act like your broker.
   - Uber
   - UberEats
   - Lyft
@@ -15,3 +15,8 @@ A toolkit using cuttlefish for android phones, that would have all of the cyber 
 - Cyber
   - WiGLE - Wardriving
   - Rogue AP/Evil Twin
+  - bluetooth driving?
+
+- Other
+  - GPS tracker/logger
+  
